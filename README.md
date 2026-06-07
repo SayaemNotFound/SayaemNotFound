@@ -50,5 +50,5 @@ I am a developer passionate about bridging the gap between hardware and intellig
 ---
 
 ### 🤝 Let's Connect!
-- 💼 **LinkedIn:** *(Add your LinkedIn link here)*
-- 📧 **Email:** *(Add your email here)*
+- 💼 **LinkedIn:** *linkedin.com/sayaem*
+- 📧 **Email:** *sayaemarafat360@gmail.com*
